@@ -2,7 +2,6 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="stylesheet" href="./assets/reset.css" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
     <link rel="stylesheet" href="./assets/CSS/style.css" />
@@ -15,12 +14,14 @@
         error earum soluta voluptatum nisi laboriosam eos saepe asperiores
         dolorum.
       </p>
-      <a href="./">Read more</a>
+      <a href="#read-more">Read more</a>
     </header>
 
     <main>
       <section class="section-a">
-        <h2>Web & Application Development</h2>
+        <div class="applicationDevelopment">
+
+            <h2>Web & Application Development</h2>
         <p>
           Lorem ipsum dolor sit amet consectetur adipisicing elit. Saepe sint
           eligendi possimus? Unde officiis magnam laborum ipsa distinctio odio,
@@ -28,6 +29,8 @@
           deserunt velit voluptas nobis sequi animi totam, accusantium, ex eius
           quia, natus quo?
         </p>
+        </div>
+      
       </section>
 
       <section class="section-b">
@@ -66,7 +69,7 @@
       </section>
 
       <section class="section-c">
-        <h2>We handle all of your digital needs</h2>
+        <h2 id="read-more">We handle all of your digital needs</h2>
         <p>
           Lorem ipsum dolor sit amet consectetur, adipisicing elit. Maxime nam
           rerum vel earum error fugiat cupiditate, dolore eius! Minus,
@@ -97,11 +100,11 @@
       </section>
     </main>
 
-    <footer>
-      <div>Acme Web Solutions</div>
-      <div>
+    <footer class="rules">
+      <p>Acme Web Solutions</p>
+      <p>
         Project By <a href="https://www.traversymedia.com/">Traversy Media</a>
-      </div>
+      </p>
     </footer>
   </body>
 </html>
