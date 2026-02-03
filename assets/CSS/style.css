@@ -98,6 +98,46 @@ h1 {
   grid-column-end: 5;
   grid-row-start: 2;
   grid-row-end: 3;
+  display: grid;
+}
+ul {
+  display: grid;
+  grid-template-columns: 1fr repeat(3, minmax(auto, 300px)) 1fr;
+  grid-template-rows: 1fr;
+  gap: 1.2em;
+  align-items: center;
+}
+
+.card-1,
+.card-2,
+.card-3 {
+  background-color: #eaeaea;
+  color: #333;
+  align-items: center;
+}
+h3 {
+  font-size: 1.4rem;
+  font-weight: bold;
+  text-align: center;
+  padding: 1em;
+}
+.card-1 {
+  display: grid;
+  grid-column-start: 2;
+  grid-column-end: 3;
+  grid-row-start: 1;
+}
+
+.card-2 {
+  display: grid;
+  grid-column-start: 3;
+  grid-column-end: 4;
+}
+
+.card-3 {
+  display: grid;
+  grid-column-start: 4;
+  grid-column-end: 5;
 }
 
 .section-c {
@@ -119,10 +159,8 @@ h1 {
 .contentSection-c {
   max-width: 650px;
   text-align: center;
- padding-bottom: 10px;
+  padding-bottom: 10px;
 }
-
-
 
 .section-d {
   grid-column-start: 1;
@@ -180,12 +218,12 @@ h1 {
   padding: 2em;
 }
 
+.media {
+  text-decoration: none;
+  color: #2690d4;
+}
 
-
-
-
-
-@media screen and (max-width: 650px) {
+@media screen and (max-width: 800px) {
   body {
     display: block;
   }
