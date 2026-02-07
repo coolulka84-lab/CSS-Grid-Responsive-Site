@@ -23,20 +23,21 @@ body {
 
 main {
   grid-column-start: 1;
-  grid-column-end: 4;
-  grid-row-start: 2;
-  grid-row-end: 3;
+  grid-column-end: 4; */
   display: grid;
-  grid-template-columns: 1fr repeat(2, minmax(auto, 25em)) 1fr;
-  grid-template-rows: 1fr 1fr 200px;
+  grid-template-columns: 1fr repeat(2, minmax(auto, 25em)) 1fr; 
 }
 
 .headerSection {
-  grid-column-start: 1;
-  grid-column-end: 4;
+  min-height: 450px;
   display: grid;
+  grid-template-columns: 1fr repeat(2, minmax(auto, 25em)) 1fr;
   align-content: center;
-  justify-items: center;
+}
+
+.center-grid {
+  grid-column-start: 2;
+  grid-column-end: 4;
 }
 
 h1 {
@@ -58,23 +59,19 @@ h1 {
 }
 
 .section-a {
-  grid-column-start: 1;
-  grid-column-end: 5;
-  grid-row-start: 1;
-  grid-row-end: 2;
-  display: grid;
-  align-content: center;
-  grid-template-columns: 1fr 400px 400px 1fr;
-  grid-template-rows: 100px 1fr;
+   display: grid;
+  grid-template-columns: 1fr repeat(2, minmax(auto, 25em)) 1fr;
 }
+
+
 
 .contentTitle {
   font-size: 1.7rem;
   font-weight: bold;
   text-align: center;
   padding: 1em;
-  grid-column-start: 1;
-  grid-column-end: 5;
+  grid-column-start: 2;
+  grid-column-end: 3;
 }
 
 .contentText-1 {
@@ -94,6 +91,7 @@ h1 {
 }
 
 .section-b {
+  padding: 10px;
   grid-column-start: 1;
   grid-column-end: 5;
   grid-row-start: 2;
@@ -195,6 +193,10 @@ h3 {
 .textAboutCompany {
   font-size: 1.1rem;
   padding-bottom: 1em;
+}
+.email {
+  text-decoration: none;
+  color: #fff;
 }
 
 .rules {
